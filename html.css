@@ -1,0 +1,326 @@
+/* =========================================
+   ОБЩИЕ СТИЛИ ДЛЯ СТРАНИЦЫ HTML
+   ========================================= */
+
+.html-main-title {
+    font-family: "Rubik Dirt", sans-serif;
+    font-weight: 400;
+    font-size: clamp(32px, 4vw, 48px);
+    color: #2712e5;            /* ← был #000, стал фиолетовый */
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* =========================================
+   ЭФФЕКТ FIELDSET/LEGEND ДЛЯ СЕКЦИЙ
+   ========================================= */
+.content-section {
+    position: relative;
+    border: 2px solid rgba(39, 18, 229, 0.3);
+    border-radius: 20px;
+    padding: 25px 20px 20px;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* Заголовки секций (легенды) — фиолетовый акцент */
+.section-title {
+    position: absolute;
+    top: -18px;
+    left: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 0 15px;
+    font-family: "Rubik Dirt", sans-serif;
+    font-weight: 400;
+    font-size: clamp(24px, 3vw, 32px);
+    color: #2712e5;            /* ← был #2712e5 (ок), но на скрине выглядел чёрным из-за h2; фиксируем */
+    margin: 0;
+    border-radius: 10px;
+}
+
+/* =========================================
+   КНОПКИ-ТЕГИ
+   ========================================= */
+.tags-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+/* Кнопки-теги: текст ЧЁРНЫЙ, как карточки на главной */
+.tag-btn {
+    background: rgba(39, 18, 229, 0.57);
+    color: #000000;            /* ← был #ffffff, стал чёрный */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-family: "Rubik Dirt", sans-serif;
+    font-weight: 400;          /* без bold — сохраняем «дырки» в буквах */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 5px 4px 3px rgba(52, 52, 52, 0.2);
+}
+
+.tag-btn:hover {
+    background: rgba(39, 18, 229, 0.85);
+    color: #000000;            /* держим чёрный и на hover */
+    transform: translateY(-3px);
+    box-shadow: 8px 6px 5px rgba(52, 52, 52, 0.3);
+}
+
+.tag-btn.active {
+    background: rgba(39, 18, 229, 0.95);
+}
+
+/* =========================================
+   ОПИСАНИЯ И СПИСКИ
+   ========================================= */
+.section-desc {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.types-list,
+.relations-list {
+    list-style: disc;
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+.types-list li,
+.relations-list li {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #444;
+    line-height: 1.7;
+}
+
+.types-list li strong,
+.relations-list li strong {
+    color: #2712e5;
+}
+
+/* =========================================
+   МОДАЛЬНЫЕ ОКНА
+   ========================================= */
+.modal-content {
+    border-radius: 25px;
+    border: 1px solid rgba(39, 18, 229, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    background: rgba(99, 102, 241, 0.1);
+    border-bottom: 2px solid rgba(39, 18, 229, 0.2);
+    border-radius: 25px 25px 0 0;
+    padding: 20px 25px;
+}
+
+.modal-title {
+    font-family: "Rubik Dirt", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #2712e5;
+}
+
+.modal-body {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333;
+    padding: 25px;
+}
+
+.modal-body p {
+    margin-bottom: 15px;
+}
+
+.modal-body .highlight {
+    color: #2712e5;
+    font-family: "Courier New", monospace;
+    font-weight: 600;
+    background: rgba(99, 102, 241, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(39, 18, 229, 0.2);
+    padding: 15px 25px;
+    border-radius: 0 0 25px 25px;
+}
+
+.btn-close-modal {
+    background: #2712e5;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "Rubik Dirt", sans-serif;
+    font-weight: 400;
+}
+
+.btn-close-modal:hover {
+    background: #1a0f99;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(39, 18, 229, 0.3);
+}
+
+/* =========================================
+   ДЕРЕВО DOM
+   ========================================= */
+.dom-tree-container {
+    text-align: center;
+    margin: 25px 0;
+    overflow-x: auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+}
+
+.dom-tree-container svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   ТАБЛИЦА АТРИБУТОВ
+   ========================================= */
+.attr-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.attr-table th {
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid rgba(39, 18, 229, 0.2);
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #2712e5;
+    font-family: "Rubik Dirt", sans-serif;
+    font-weight: 400;
+}
+
+.attr-table td {
+    border: 1px solid rgba(39, 18, 229, 0.15);
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.attr-table code {
+    background: rgba(99, 102, 241, 0.1);
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-family: "Courier New", monospace;
+    color: #2712e5;
+    font-weight: 600;
+}
+
+/* =========================================
+   БЛОК ПРИМЕРА КОДА
+   ========================================= */
+.code-example {
+    background: rgba(39, 18, 229, 0.05);
+    border-left: 4px solid #2712e5;
+    padding: 18px 22px;
+    margin: 20px 0;
+    border-radius: 0 15px 15px 0;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    white-space: pre-wrap;
+    color: #333;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================================
+   БЛОК ЗАМЕЧАНИЯ
+   ========================================= */
+.note-box {
+    background: rgba(255, 193, 7, 0.15);
+    border-left: 4px solid #ffc107;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 0 15px 15px 0;
+    font-size: 14px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.note-box strong {
+    color: #856404;
+}
+
+/* =========================================
+   ПУТИ (относительный/абсолютный)
+   ========================================= */
+.path-block {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 18px 22px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border-left: 4px solid #6366f1;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.path-block code {
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    color: #2712e5;
+    background: rgba(99, 102, 241, 0.1);
+    padding: 3px 8px;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 5px 0;
+}
+
+.path-block .path-comment {
+    color: #666;
+    font-style: italic;
+    font-size: 13px;
+    margin-top: 8px;
+    padding-left: 10px;
+    border-left: 2px solid rgba(99, 102, 241, 0.3);
+}
+
+/* =========================================
+   АДАПТИВНОСТЬ
+   ========================================= */
+/* НОУТБУКИ (xl: 1200px–1399px): уменьшаем карточки, чтобы не выглядели массивно */
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+    .visit_card {
+        max-width: 310px;
+        height: 180px;
+        border-radius: 26px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .section-title {
+        position: static;
+        background: transparent;
+        padding: 0;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .content-section {
+        padding: 20px 15px;
+    }
+
+    .tag-btn {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+}

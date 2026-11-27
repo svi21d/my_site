@@ -1,0 +1,125 @@
+/* =========================================
+   ШРИФТЫ
+   ========================================= */
+@font-face {
+    font-family: "Rubik Dirt";
+    font-style: normal;
+    font-weight: 400;
+    src: url("fonts/RubikDirt/RubikDirt-Regular.ttf") format("truetype");
+}
+
+/* =========================================
+   ОБЩИЕ СТИЛИ И ФОН
+   ========================================= */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.background_all {
+    background: radial-gradient(125% 125% at 50% 90%, #fff 40%, #6366f1 100%);
+}
+
+/* =========================================
+   ШАПКА ПРОФИЛЯ
+   ========================================= */
+header {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+h1 a {
+    text-decoration: none;
+    color: #000000;
+    font-family: "Rubik Dirt", sans-serif;
+    font-size: clamp(40px, 5vw, 60px);
+    transition: color 0.3s ease;
+}
+
+h1 a:hover {
+    color: #6366f1;
+}
+
+/* =========================================
+   ОСНОВНАЯ ЧАСТЬ: КАРТОЧКИ
+   ========================================= */
+.visit_card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 330px; /* Немного увеличил, чтобы красиво смотреться в 3-4 колонки внутри col-10 */
+    height: 190px;
+    border-radius: 30px;
+    background-color: rgba(39, 18, 229, 0.57);
+    text-decoration: none;
+    box-shadow: 10px 7px 5px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.visit_card:hover {
+    transform: scale(1.05);
+    box-shadow: 15px 10px 8px rgba(52, 52, 52, 0.4);
+}
+
+.font_visitC {
+    font-family: "Rubik Dirt", sans-serif;
+    color: #000000;
+    font-size: clamp(28px, 3.5vw, 45px);
+    text-align: center;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================
+   БОКОВАЯ ПАНЕЛЬ: ЗАМЕТКИ
+   ========================================= */
+.notes_wrapper {
+    background-color: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 26px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    /* Опционально: можно сделать липким при скролле */
+    position: sticky;
+    top: 20px;
+}
+
+.notes_title {
+    font-family: "Rubik Dirt", sans-serif;
+    color: #000000;
+    font-size: clamp(24px, 2.5vw, 32px);
+    text-align: center;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    padding-bottom: 10px;
+}
+
+.note_item {
+    transition: transform 0.2s ease;
+    border: 1px solid rgba(39, 18, 229, 0.1);
+}
+
+.note_item:hover {
+    transform: translateX(5px);
+    background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* =========================================
+   АДАПТИВНОСТЬ
+   ========================================= */
+/* НОУТБУКИ (xl: 1200px–1399px): уменьшаем карточки, чтобы не выглядели массивно */
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+    .visit_card {
+        max-width: 310px;
+        height: 180px;
+        border-radius: 26px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .visit_card {
+        height: 160px;
+        border-radius: 20px;
+    }
+}
