@@ -4,8 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Главная - Пособник</title>
-
+    <title>
+        <?php
+        if(!empty($tab_name)){
+            echo $tab_name;
+        }else{
+            echo 'Главная';
+        }
+        ?>
+    </title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="./general.css">
     <link rel="stylesheet" href="./html.css">
@@ -16,7 +23,7 @@
     <!-- ШАПКА ПРОФИЛЯ -->
     <header class="d-flex align-items-center ps-3">
         <h1 class="ms-2 mb-0">
-            <a href="./">Пособник</a>
+            <a href="./" class="js-home">Пособник</a>
         </h1>
     </header>
 
@@ -40,7 +47,7 @@
             <main class="col-12 col-xl-9 col-xxl-9">
 
                 <!-- ПО УМОЛЧАНИЮ (главная) — сетка карточек -->
-                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 row-cols-xxl-4 g-4">
+                <div class="row card-grid row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
 
                     <!-- карточка 1 -->
                     <div class="col d-flex justify-content-center">

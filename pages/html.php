@@ -1,7 +1,7 @@
-<!-- pages/html.html -->
+<!-- pages/html.php -->
 <h1 class="html-main-title mb-4">Основные теги HTML</h1>
 
-<!-- БЛОК «ОСНОВНЫЕ ТЕГИ» — теперь такая же секция, как остальные -->
+<!-- БЛОК «ОСНОВНЫЕ ТЕГИ» -->
 <div class="content-section">
     <h2 class="section-title">Основные теги</h2>
     <div class="tags-row">
@@ -27,13 +27,9 @@
     </p>
     <p class="section-desc">Все HTML-элементы делятся на 5 типов:</p>
     <ul class="types-list">
-        <li>пустые элементы — не имеют закрывающего тега и содержимого (например, <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>,
-            <code>&lt;img&gt;</code>)
-        </li>
+        <li>пустые элементы — не имеют закрывающего тега и содержимого (например, <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>)</li>
         <li>элементы с неформатированным текстом — содержат только текст без вложенных тегов</li>
-        <li>элементы, выводящие неформатированный текст — отображают текст как есть (например, <code>&lt;pre&gt;</code>,
-            <code>&lt;code&gt;</code>)
-        </li>
+        <li>элементы, выводящие неформатированный текст — отображают текст как есть (например, <code>&lt;pre&gt;</code>, <code>&lt;code&gt;</code>)</li>
         <li>элементы из другого пространства имён — SVG, MathML</li>
         <li>обычные элементы — могут содержать другие элементы и текст</li>
     </ul>
@@ -165,155 +161,18 @@
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
             </div>
             <div class="modal-body">
-                <p>Элементы, находящиеся внутри элемента <span class="highlight">&lt;html&gt;</span>, образуют дерево
-                    документа, так называемую объектную модель документа, DOM (Document Object Model). При этом элемент
-                    <span class="highlight">&lt;html&gt;</span> является корневым элементом.</p>
+                <p>Элементы, находящиеся внутри элемента <span class="highlight">&lt;html&gt;</span>, образуют дерево документа, так называемую объектную модель документа, DOM (Document Object Model). При этом элемент <span class="highlight">&lt;html&gt;</span> является корневым элементом.</p>
 
-                <!-- Дерево DOM (SVG схема) -->
-                <div class="dom-tree-container">
-                    <svg width="600" height="320" viewBox="0 0 600 320">
-                        <!-- Линии связей -->
-                        <line x1="300" y1="30" x2="150" y2="80" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="300" y1="30" x2="450" y2="80" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="150" y1="105" x2="70" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="150" y1="105" x2="150" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="150" y1="105" x2="230" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="450" y1="105" x2="310" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="450" y1="105" x2="370" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="450" y1="105" x2="430" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="450" y1="105" x2="520" y2="155" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="370" y1="180" x2="370" y2="220" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="520" y1="180" x2="470" y2="220" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="520" y1="180" x2="520" y2="220" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="520" y1="180" x2="570" y2="220" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="470" y1="245" x2="470" y2="280" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="520" y1="245" x2="520" y2="280" stroke="#6366f1" stroke-width="2"/>
-                        <line x1="570" y1="245" x2="570" y2="280" stroke="#6366f1" stroke-width="2"/>
+                <img src="../img/DOM.png" class="img-fluid mx-auto d-block my-3" alt="DOM дерево">
 
-                        <!-- Узлы -->
-                        <rect x="260" y="10" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="300" y="30" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">html
-                        </text>
-                        <rect x="110" y="80" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="150" y="100" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">head
-                        </text>
-                        <rect x="410" y="80" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="450" y="100" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">body
-                        </text>
-                        <rect x="30" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="70" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">title
-                        </text>
-                        <rect x="110" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="150" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">link
-                        </text>
-                        <rect x="190" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="230" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">script
-                        </text>
-                        <rect x="270" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="310" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">h1
-                        </text>
-                        <rect x="330" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="370" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">p
-                        </text>
-                        <rect x="390" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="430" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">h2
-                        </text>
-                        <rect x="480" y="155" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="520" y="175" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">nav
-                        </text>
-                        <rect x="330" y="220" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="370" y="240" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">span
-                        </text>
-                        <rect x="430" y="220" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="470" y="240" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">li
-                        </text>
-                        <rect x="480" y="220" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="520" y="240" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">li
-                        </text>
-                        <rect x="530" y="220" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="570" y="240" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">li
-                        </text>
-                        <rect x="430" y="280" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="470" y="300" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">a
-                        </text>
-                        <rect x="480" y="280" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="520" y="300" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">a
-                        </text>
-                        <rect x="530" y="280" width="80" height="30" rx="8" fill="#6366f1" stroke="#2712e5"
-                              stroke-width="2"/>
-                        <text x="570" y="300" text-anchor="middle" font-family="Courier New" font-size="14"
-                              font-weight="bold" fill="#fff">a
-                        </text>
-                    </svg>
-                </div>
-
-                <p>Для полного понимания структуры элементов, рассмотрим "родственные отношения" между ними. Отношения
-                    между множественными вложенными элементами подразделяются на родительские, дочерние и
-                    сестринские.</p>
+                <p>Для полного понимания структуры элементов, рассмотрим "родственные отношения" между ними. Отношения между множественными вложенными элементами подразделяются на родительские, дочерние и сестринские.</p>
 
                 <ul class="relations-list">
-                    <li><strong>Предок</strong> — элемент, который заключает в себе другие элементы. На картинке этим
-                        элементом является тег <span class="highlight">&lt;html&gt;</span>. В то же время элемент <span
-                                class="highlight">&lt;body&gt;</span> является предком для всех содержащихся в нем
-                        элементов: <span class="highlight">&lt;h1&gt;</span>, <span class="highlight">&lt;p&gt;</span>,
-                        <span class="highlight">&lt;span&gt;</span>, <span class="highlight">&lt;nav&gt;</span> и т.д.
-                    </li>
-                    <li><strong>Потомок</strong> — элемент, расположенный внутри одного или более типов элементов.
-                        Например, <span class="highlight">&lt;body&gt;</span> является потомком <span class="highlight">&lt;html&gt;</span>,
-                        а элемент <span class="highlight">&lt;p&gt;</span> является потомком одновременно для <span
-                                class="highlight">&lt;body&gt;</span> и <span class="highlight">&lt;html&gt;</span>.
-                    </li>
-                    <li><strong>Родительский элемент</strong> — элемент, связанный с другими элементами более низкого
-                        уровня, и находящийся на дереве выше их. На рисунке выше <span
-                                class="highlight">&lt;html&gt;</span> является родительским только для <span
-                                class="highlight">&lt;head&gt;</span> и <span class="highlight">&lt;body&gt;</span>.
-                        Элемент <span class="highlight">&lt;p&gt;</span> является родительским только для <span
-                                class="highlight">&lt;span&gt;</span>.
-                    </li>
-                    <li><strong>Дочерний элемент</strong> — элемент, непосредственно подчиненный другому элементу более
-                        высокого уровня. На рисунке выше элементы <span class="highlight">&lt;h1&gt;</span>, <span
-                                class="highlight">&lt;h2&gt;</span>, <span class="highlight">&lt;p&gt;</span> и <span
-                                class="highlight">&lt;nav&gt;</span> являются дочерними по отношению к <span
-                                class="highlight">&lt;body&gt;</span>.
-                    </li>
-                    <li><strong>Сестринский элемент</strong> — элемент, имеющий общий родительский элемент с
-                        рассматриваемым, так называемые элементы одного уровня. На рисунке выше <span class="highlight">&lt;head&gt;</span>
-                        и <span class="highlight">&lt;body&gt;</span> — элементы одного уровня, так же как и элементы
-                        <span class="highlight">&lt;h1&gt;</span>, <span class="highlight">&lt;h2&gt;</span> и <span
-                                class="highlight">&lt;p&gt;</span> являются между собой сестринскими.
-                    </li>
+                    <li><strong>Предок</strong> — элемент, который заключает в себе другие элементы. На картинке этим элементом является тег <span class="highlight">&lt;html&gt;</span>. В то же время элемент <span class="highlight">&lt;body&gt;</span> является предком для всех содержащихся в нем элементов: <span class="highlight">&lt;h1&gt;</span>, <span class="highlight">&lt;p&gt;</span>, <span class="highlight">&lt;span&gt;</span>, <span class="highlight">&lt;nav&gt;</span> и т.д.</li>
+                    <li><strong>Потомок</strong> — элемент, расположенный внутри одного или более типов элементов. Например, <span class="highlight">&lt;body&gt;</span> является потомком <span class="highlight">&lt;html&gt;</span>, а элемент <span class="highlight">&lt;p&gt;</span> является потомком одновременно для <span class="highlight">&lt;body&gt;</span> и <span class="highlight">&lt;html&gt;</span>.</li>
+                    <li><strong>Родительский элемент</strong> — элемент, связанный с другими элементами более низкого уровня, и находящийся на дереве выше их. На рисунке выше <span class="highlight">&lt;html&gt;</span> является родительским только для <span class="highlight">&lt;head&gt;</span> и <span class="highlight">&lt;body&gt;</span>. Элемент <span class="highlight">&lt;p&gt;</span> является родительским только для <span class="highlight">&lt;span&gt;</span>.</li>
+                    <li><strong>Дочерний элемент</strong> — элемент, непосредственно подчиненный другому элементу более высокого уровня. На рисунке выше элементы <span class="highlight">&lt;h1&gt;</span>, <span class="highlight">&lt;h2&gt;</span>, <span class="highlight">&lt;p&gt;</span> и <span class="highlight">&lt;nav&gt;</span> являются дочерними по отношению к <span class="highlight">&lt;body&gt;</span>.</li>
+                    <li><strong>Сестринский элемент</strong> — элемент, имеющий общий родительский элемент с рассматриваемым, так называемые элементы одного уровня. На рисунке выше <span class="highlight">&lt;head&gt;</span> и <span class="highlight">&lt;body&gt;</span> — элементы одного уровня, так же как и элементы <span class="highlight">&lt;h1&gt;</span>, <span class="highlight">&lt;h2&gt;</span> и <span class="highlight">&lt;p&gt;</span> являются между собой сестринскими.</li>
                 </ul>
             </div>
             <div class="modal-footer">
@@ -322,6 +181,242 @@
         </div>
     </div>
 </div>
+
+<!-- МОДАЛКА: <HTML> -->
+<div class="modal fade" id="modal-html" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;html&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Является корневым элементом документа. Все остальные элементы содержатся внутри
+                    <span class="highlight">&lt;html&gt;...&lt;/html&gt;</span>. Всё, что находится за пределами
+                    элемента, не воспринимается браузером как HTML-код и никак им не обрабатывается.
+                </p>
+
+                <div class="code-example"><span class="code-tag">&lt;!DOCTYPE html&gt;</span>
+                    <span class="code-tag">&lt;html</span> <span class="code-attr">lang</span>=<span class="code-value">"ru"</span><span class="code-tag">&gt;</span>
+                    <span class="code-tag">&lt;head&gt;</span>...<span class="code-tag">&lt;/head&gt;</span>
+                    <span class="code-tag">&lt;body&gt;</span>...<span class="code-tag">&lt;/body&gt;</span>
+                    <span class="code-tag">&lt;/html&gt;</span></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <HEAD> -->
+<div class="modal fade" id="modal-head" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;head&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Раздел <span class="highlight">&lt;head&gt;...&lt;/head&gt;</span> содержит техническую информацию о странице: заголовок, описание, ключевые слова для поисковых машин, кодировку и т.д. Введённая в нём информация не отображается в окне браузера, однако содержит данные, которые указывают браузеру, как следует обрабатывать страницу.</p>
+
+                <div class="code-example">&lt;head&gt;
+                    &lt;meta charset="UTF-8"&gt;
+                    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                    &lt;title&gt;Мой сайт&lt;/title&gt;
+                    &lt;link rel="stylesheet" href="style.css"&gt;
+                    &lt;/head&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <TITLE> -->
+<div class="modal fade" id="modal-title" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;title&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Обязательным элементом раздела <span class="highlight">&lt;head&gt;</span> является <span class="highlight">&lt;title&gt;</span>. Текст, размещённый внутри элемента <span class="highlight">&lt;title&gt;</span>, отображается в строке заголовка веб-браузера.</p>
+
+                <p>Длина заголовка должна быть не более 60 символов, чтобы полностью поместиться в заголовке. Текст заголовка должен содержать максимально полное описание содержимого веб-страницы.</p>
+
+                <div class="code-example">&lt;title&gt;Мой сайт — Главная страница&lt;/title&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <META> -->
+<div class="modal fade" id="modal-meta" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;meta&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Необязательным элементом раздела <span class="highlight">&lt;head&gt;</span> является элемент <span class="highlight">&lt;meta&gt;</span>. С его помощью можно задать описание содержимого страницы и ключевые слова для поисковых машин, автора HTML-документа и прочие свойства метаданных.</p>
+
+                <p>Элемент <span class="highlight">&lt;head&gt;</span> может содержать несколько элементов <span class="highlight">&lt;meta&gt;</span>, потому что в зависимости от используемых атрибутов они несут различную информацию.</p>
+
+                <div class="code-example">&lt;meta name="description" content="описание содержимого страницы"&gt;
+                    &lt;meta name="keywords" content="ключевые слова через запятую"&gt;</div>
+
+                <p>Описание содержимого страницы и ключевые слова одновременно можно указывать на нескольких языках, например, на русском и английском:</p>
+
+                <div class="code-example">&lt;meta name="description" lang="ru" content="описание содержимого страницы"&gt;
+                    &lt;meta name="description" lang="en" content="description"&gt;
+                    &lt;meta name="keywords" lang="ru" content="ключевые слова через запятую"&gt;
+                    &lt;meta name="keywords" lang="en" content="keywords"&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <STYLE> -->
+<div class="modal fade" id="modal-style" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;style&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Внутри этого элемента задаются стили, которые используются на странице. Для задания стилей в HTML-документе используется язык CSS. Таких элементов на странице может быть несколько.</p>
+
+                <p>Элемент может содержать код форматирования как самих элементов веб-страницы, так и веб-страницы целиком.</p>
+
+                <div class="code-example">&lt;style&gt;
+                    .paper {
+                    width: 200px;
+                    height: 300px;
+                    background-color: #ef4444;
+                    color: #666666;
+                    }
+                    &lt;/style&gt;</div>
+
+                <p>Для подключения заданного стиля к элементу необходимо присвоить соответствующее название через атрибут <span class="highlight">class</span>:</p>
+
+                <div class="code-example">&lt;div class="paper"&gt;
+                    ...
+                    &lt;/div&gt;</div>
+
+                <p>CSS-код можно встраивать непосредственно в элемент разметки в виде значения атрибута <span class="highlight">style</span>, например:</p>
+
+                <div class="code-example">&lt;p style="color: #666666; background-color: #ef4444; padding: 20px;"&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <LINK> -->
+<div class="modal fade" id="modal-link" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;link&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Задать стили для документа можно также при помощи другого способа — записать их в отдельный файл с расширением <span class="highlight">.css</span>, например, <span class="highlight">style.css</span>.</p>
+
+                <p>Подключить файл со стилями к веб-странице можно двумя способами:</p>
+                <ul class="types-list">
+                    <li>через директиву <code>@import url</code></li>
+                    <li>с использованием элемента <code>&lt;link&gt;</code>. Данный способ является предпочтительным.</li>
+                </ul>
+
+                <div class="code-example">&lt;!DOCTYPE html&gt;
+                    &lt;html&gt;
+                    &lt;head&gt;
+                    &lt;style&gt;
+                    @import url(style.css);
+                    &lt;/style&gt;
+                    &lt;meta&gt;
+                    &lt;title&gt;&lt;/title&gt;
+                    &lt;/head&gt;</div>
+
+                <p>Элемент <span class="highlight">&lt;link&gt;</span> определяет отношение между текущей страницей и другими документами. Таких элементов на странице может быть несколько.</p>
+
+                <div class="code-example">&lt;link rel="stylesheet" href="style.css" type="text/css"&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <SCRIPT> -->
+<div class="modal fade" id="modal-script" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;script&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>Элемент <span class="highlight">&lt;script&gt;</span> позволяет присоединять к документу различные сценарии. Текст сценария может располагаться либо внутри этого элемента, либо во внешнем файле. Если текст сценария расположен во внешнем файле, то он подключается с помощью атрибутов элемента.</p>
+
+                <div class="code-example">&lt;!-- Внутренний скрипт --&gt;
+                    &lt;script&gt;
+                    console.log("Привет!");
+                    &lt;/script&gt;
+
+                    &lt;!-- Внешний скрипт --&gt;
+                    &lt;script src="app.js" defer&gt;&lt;/script&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛКА: <BODY> -->
+<div class="modal fade" id="modal-body" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">&lt;body&gt;</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <p>В разделе <span class="highlight">&lt;body&gt;</span> располагается всё содержимое документа.</p>
+
+                <div class="code-example">&lt;body&gt;
+                    &lt;header&gt;...&lt;/header&gt;
+                    &lt;main&gt;
+                    &lt;h1&gt;Добро пожаловать!&lt;/h1&gt;
+                    &lt;p&gt;Это содержимое страницы.&lt;/p&gt;
+                    &lt;/main&gt;
+                    &lt;footer&gt;...&lt;/footer&gt;
+                    &lt;/body&gt;</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-close-modal" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Остальные модалки (i, b, s, u, sub, sup, small, mark, br, hr, code, pre, ol, ul, li, a, nav, img, video, source, audio, iframe, blockquote, cite, q, table, tr, td, th, caption, thead, tbody, tfoot, form, fieldset, legend, label, input, textarea, select, option, optgroup, button, header, footer, main, section, article, aside, svg) остаются как были -->
 
 <!-- Остальные модальные окна остаются без изменений, просто скопируйте их из вашего исходного файла -->
 <!-- МОДАЛКА: <HTML>, <HEAD>, <TITLE>, <META>, <STYLE>, <LINK>, <SCRIPT>, <BODY>, <A>, <IMG>, <TABLE>, <FORM>, <INPUT>, <I>, <B>, <BR>, <NAV>, <VIDEO>, <BUTTON>, <MAIN>, <SVG> -->
